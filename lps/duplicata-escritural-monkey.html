@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex, nofollow">
+<style id="tr-archive-style">
+#tr-archive-bar{position:relative;z-index:2147483647;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;
+ padding:8px max(16px,env(safe-area-inset-left,0px));background:#080808;color:#A1A19D;border-bottom:1px solid rgba(200,241,53,.35);
+ font:500 12px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;text-align:center}
+#tr-archive-bar strong{color:#F5F5F2;font-weight:600}
+#tr-archive-bar .tr-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#C8F135;margin-right:6px;vertical-align:1px}
+#tr-archive-bar a{color:#C8F135;text-decoration:none;font-weight:600;white-space:nowrap}
+#tr-archive-bar a:hover{text-decoration:underline}
+@media (max-width:640px){#tr-archive-bar{font-size:11px;padding-top:6px;padding-bottom:6px}#tr-archive-bar .tr-note{display:none}}
+#cookie-law-info-bar,.cli-modal,.cli-modal-backdrop,#cliSettingsPopup,.cky-consent-container,.cky-overlay,.elementor-popup-modal{display:none!important}
+.elementor-invisible{visibility:visible!important;opacity:1!important}
+#tr-archive-bar{position:fixed;top:0;left:0;right:0}html{padding-top:var(--tr-bar-h,34px)}.fade-up{opacity:1!important;transform:none!important}
+</style>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plataforma de Duplicatas Escriturais · Arquivo de portfólio — Túlio Rodrigues</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    /* === MONKEY BRAND === */
+    --blue:        #21409A;
+    --blue-dark:   #172D72;
+    --blue-mid:    #1A3480;
+    --blue-light:  #2D53C0;
+    --blue-soft:   rgba(33,64,154,0.09);
+    --blue-soft2:  rgba(33,64,154,0.15);
+
+    /* secondary palette — no yellow as action */
+    --green:       #009966;
+    --green-soft:  rgba(0,153,102,0.10);
+    --pink:        #CE596D;
+    --pink-soft:   rgba(206,89,109,0.10);
+    --purple:      #744DA6;
+    --purple-soft: rgba(116,77,166,0.10);
+
+    /* neutral */
+    --bg:          #F4F6FB;
+    --bg2:         #EBEEf7;
+    --white:       #FFFFFF;
+    --dark:        #0D1633;
+    --dark2:       #162040;
+    --dark3:       #1D2B52;
+    --text:        #0D1633;
+    --text-mid:    #3A4A72;
+    --text-muted:  #7A88AA;
+    --text-light:  #A8B4CC;
+    --border:      rgba(33,64,154,0.11);
+    --border2:     rgba(33,64,154,0.22);
+    --shadow-sm:   0 2px 8px rgba(33,64,154,0.07);
+    --shadow-md:   0 6px 24px rgba(33,64,154,0.11);
+    --shadow-lg:   0 16px 48px rgba(33,64,154,0.15);
+    --radius:      12px;
+    --radius-lg:   16px;
+
+    /* action color — blue itself, no yellow */
+    --action:      #21409A;
+    --action-dark: #172D72;
+    --action-text: #FFFFFF;
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+    font-size: 16px;
+  }
+
+  /* ====== NAV ====== */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: .875rem 2rem;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow: var(--shadow-sm);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 10px; }
+  .nav-logo img.logo-icon { height: 28px; width: auto; }
+  .nav-logo img.logo-word { height: 16px; width: auto; }
+  .nav-right { display: flex; align-items: center; gap: 1.25rem; }
+  .nav-link { font-size: 13px; color: var(--text-mid); text-decoration: none; transition: color .15s; font-weight: 400; }
+  .nav-link:hover { color: var(--blue); }
+  .btn-nav {
+    background: var(--blue); color: #fff;
+    font-size: 13px; font-weight: 600;
+    padding: 9px 20px; border-radius: 7px; border: none;
+    cursor: pointer; text-decoration: none;
+    transition: background .15s, transform .1s;
+    display: inline-block;
+  }
+  .btn-nav:hover { background: var(--blue-dark); transform: translateY(-1px); }
+
+  /* ====== SHARED ====== */
+  .container { max-width: 1080px; margin: 0 auto; }
+  section { padding: 5rem 2rem; }
+  .sec-label {
+    font-size: 11px; font-weight: 600; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--blue);
+    margin-bottom: .6rem;
+  }
+  .sec-title {
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 700; line-height: 1.14;
+    letter-spacing: -0.5px; color: var(--dark);
+    margin-bottom: .9rem;
+  }
+  .sec-sub {
+    font-size: 16px; color: var(--text-muted);
+    line-height: 1.7; max-width: 560px; font-weight: 400;
+  }
+
+  /* ====== HERO ====== */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 8rem 2rem 5rem;
+    background: var(--dark2);
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0; z-index: 0;
+    background:
+      radial-gradient(ellipse 55% 55% at 82% 55%, rgba(33,64,154,0.50) 0%, transparent 65%),
+      radial-gradient(ellipse 35% 45% at 8% 75%, rgba(116,77,166,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse 28% 35% at 45% 0%, rgba(0,153,102,0.10) 0%, transparent 55%);
+  }
+  .hero-grid {
+    position: absolute; inset: 0; z-index: 0; opacity: .14;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 52px 52px;
+  }
+  .hero-inner {
+    position: relative; z-index: 1;
+    display: grid; grid-template-columns: 1.1fr 0.9fr;
+    gap: 4rem; align-items: center;
+  }
+
+  /* eyebrow — uses green as highlight instead of yellow */
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(0,153,102,0.14);
+    border: 1px solid rgba(0,153,102,0.35);
+    border-radius: 20px; padding: 5px 14px;
+    font-size: 12px; font-weight: 500; color: #33CC99;
+    margin-bottom: 1.25rem; letter-spacing: .3px;
+  }
+  .eyebrow-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: #33CC99;
+    animation: blink 2.2s ease-in-out infinite;
+  }
+  @keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.75)} }
+
+  .hero h1 {
+    font-size: clamp(32px, 4.5vw, 55px);
+    font-weight: 700; line-height: 1.08;
+    letter-spacing: -1px; color: #fff;
+    margin-bottom: 1.25rem;
+  }
+  .hero h1 .accent { color: #7CA5F5; }
+
+  .hero-sub {
+    font-size: 17px; color: rgba(255,255,255,0.60);
+    line-height: 1.7; margin-bottom: 2rem; font-weight: 400;
+  }
+  .hero-sub strong { color: rgba(255,255,255,.85); font-weight: 600; }
+
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .btn-primary {
+    background: var(--blue); color: #fff;
+    font-size: 15px; font-weight: 600;
+    padding: 15px 30px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15);
+    cursor: pointer; text-decoration: none; display: inline-block;
+    transition: transform .15s, box-shadow .2s, background .15s;
+    box-shadow: 0 4px 20px rgba(33,64,154,0.45);
+  }
+  .btn-primary:hover { background: var(--blue-light); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(33,64,154,0.55); }
+  .btn-ghost {
+    background: rgba(255,255,255,0.07); color: rgba(255,255,255,.7);
+    font-size: 14px; font-weight: 400; padding: 15px 20px;
+    border: 1px solid rgba(255,255,255,.12); border-radius: 8px;
+    cursor: pointer; text-decoration: none; display: inline-block;
+    transition: background .15s, color .15s;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); color: #fff; }
+
+  .hero-guarantee {
+    margin-top: 1.25rem; display: flex; gap: 1.25rem; flex-wrap: wrap;
+  }
+  .hg-item {
+    display: flex; align-items: center; gap: 6px;
+    font-size: 12px; color: rgba(255,255,255,.42);
+  }
+  .hg-item::before {
+    content: '✓'; font-size: 11px; font-weight: 700;
+    color: var(--green); flex-shrink: 0;
+  }
+
+  /* hero card */
+  .hero-visual { position: relative; }
+  .hero-card {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 16px; overflow: hidden;
+    backdrop-filter: blur(8px);
+  }
+  .hc-header {
+    background: rgba(255,255,255,.04);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    padding: .9rem 1.2rem;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .hc-dots { display: flex; gap: 5px; }
+  .hc-dot { width: 9px; height: 9px; border-radius: 50%; }
+  .hc-dot:nth-child(1){background:#FF5F57}.hc-dot:nth-child(2){background:#FFBD2E}.hc-dot:nth-child(3){background:#28CA41}
+  .hc-label { font-size: 12px; color: rgba(255,255,255,.4); }
+  .hc-body { padding: 1.4rem; }
+  .hc-section { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: .7rem; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 1rem; }
+  .stat-box {
+    background: rgba(33,64,154,.3); border: 1px solid rgba(255,255,255,.08);
+    border-radius: 8px; padding: .7rem;
+  }
+  .stat-label { font-size: 10px; color: rgba(255,255,255,.4); margin-bottom: 3px; }
+  .stat-val { font-size: 22px; font-weight: 700; color: #fff; }
+  .stat-val.gr { color: #33CC99; }
+  .stat-sub { font-size: 10px; color: rgba(255,255,255,.35); margin-top: 2px; }
+  .bar-item { margin-bottom: .55rem; }
+  .bar-label-row { display: flex; justify-content: space-between; font-size: 11px; color: rgba(255,255,255,.45); margin-bottom: 3px; }
+  .bar-track { height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 2px; }
+  .hc-badge {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: rgba(0,153,102,.15); border: 1px solid rgba(0,153,102,.25);
+    border-radius: 4px; padding: 4px 10px;
+    font-size: 11px; color: #33CC99; margin-top: .6rem;
+  }
+  .float-badge {
+    position: absolute;
+    background: var(--white); border: 1px solid var(--border2);
+    border-radius: 10px; padding: .5rem .9rem;
+    font-size: 11px; color: var(--text);
+    display: flex; align-items: center; gap: 7px;
+    box-shadow: var(--shadow-lg);
+    font-weight: 500;
+  }
+  .fb-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
+  .fb-dot-blue { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); flex-shrink: 0; }
+  .fb1 { top: -18px; right: -12px; }
+  .fb2 { bottom: -14px; left: -12px; }
+
+  /* ====== URGENCY BAR ====== */
+  .urgency-bar {
+    background: var(--blue); padding: .8rem 2rem;
+    display: flex; align-items: center; justify-content: center; gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .ub-text { font-size: 13px; color: rgba(255,255,255,.82); }
+  .ub-text strong { color: #fff; font-weight: 600; }
+  .ub-cta {
+    font-size: 13px; color: #fff; font-weight: 600;
+    text-decoration: underline; white-space: nowrap;
+    transition: opacity .15s; text-underline-offset: 3px;
+  }
+  .ub-cta:hover { opacity: .8; }
+  .ub-sep { color: rgba(255,255,255,.3); }
+
+  /* ====== O QUE MUDA ====== */
+  .what-section { background: var(--bg); }
+  .comparison {
+    display: grid; grid-template-columns: 1fr 52px 1fr;
+    gap: 0; margin-top: 2.5rem; align-items: start;
+  }
+  .comp-col { border-radius: var(--radius); padding: 1.5rem; }
+  .comp-before { background: #fff; border: 1px solid var(--border); }
+  .comp-after { background: var(--blue); }
+  .comp-head {
+    font-size: 11px; font-weight: 600; letter-spacing: 1.5px;
+    text-transform: uppercase; padding-bottom: .75rem;
+    border-bottom: 1px solid; margin-bottom: 1rem;
+  }
+  .comp-head.before { color: var(--text-muted); border-color: var(--border); }
+  .comp-head.after { color: rgba(255,255,255,.55); border-color: rgba(255,255,255,.15); }
+  .comp-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    margin-bottom: .8rem; font-size: 14px; line-height: 1.4;
+  }
+  .comp-item.before { color: var(--text-muted); }
+  .comp-item.after { color: rgba(255,255,255,.92); }
+  .ci-icon {
+    width: 18px; height: 18px; border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 1px; font-size: 10px; font-weight: 700;
+  }
+  .ci-x { background: var(--pink-soft); color: var(--pink); }
+  .ci-ok { background: rgba(0,153,102,.2); color: #33CC99; }
+  .comp-mid {
+    display: flex; align-items: center; justify-content: center;
+    padding-top: 5rem;
+  }
+  .comp-arrow-circle {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--white); border: 2px solid var(--blue);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--blue); font-size: 16px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* ====== COMO FUNCIONA ====== */
+  .steps-section { background: var(--white); }
+  .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-top: 2.5rem; }
+  .step-card {
+    position: relative; padding: 1.5rem;
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: box-shadow .2s, border-color .2s;
+  }
+  .step-card:hover { box-shadow: var(--shadow-md); border-color: var(--border2); }
+  .step-num-badge {
+    position: absolute; top: 1.25rem; right: 1.25rem;
+    font-size: 12px; font-weight: 700; color: var(--blue);
+    background: var(--blue-soft); width: 28px; height: 28px;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  }
+  .step-icon {
+    width: 42px; height: 42px; border-radius: 10px;
+    background: var(--blue-soft); border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: .85rem;
+  }
+  .step-icon svg { width: 20px; height: 20px; stroke: var(--blue); fill: none; stroke-width: 1.8; }
+  .step-title { font-size: 16px; font-weight: 600; color: var(--dark); margin-bottom: .35rem; }
+  .step-desc { font-size: 13px; color: var(--text-muted); line-height: 1.55; }
+  .connector {
+    position: absolute; right: -1rem; top: 2.25rem;
+    font-size: 16px; color: var(--text-light); z-index: 2;
+  }
+
+  /* ====== BENEFÍCIOS ====== */
+  .benefits-section { background: var(--bg); }
+  .benefits-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; margin-top: 2.5rem; }
+  .benefit-card {
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.25rem;
+    transition: box-shadow .2s, border-color .2s, transform .2s;
+  }
+  .benefit-card:hover { box-shadow: var(--shadow-md); border-color: var(--border2); transform: translateY(-2px); }
+  .benefit-icon {
+    width: 40px; height: 40px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: .85rem;
+  }
+  .benefit-icon svg { width: 20px; height: 20px; fill: none; stroke-width: 1.8; }
+  .bi-blue { background: var(--blue-soft); }
+  .bi-blue svg { stroke: var(--blue); }
+  .bi-green { background: var(--green-soft); }
+  .bi-green svg { stroke: var(--green); }
+  .bi-pink { background: var(--pink-soft); }
+  .bi-pink svg { stroke: var(--pink); }
+  .bi-purple { background: var(--purple-soft); }
+  .bi-purple svg { stroke: var(--purple); }
+  .benefit-title { font-size: 15px; font-weight: 600; color: var(--dark); margin-bottom: .3rem; }
+  .benefit-desc { font-size: 13px; color: var(--text-muted); line-height: 1.55; }
+  .benefit-tag {
+    display: inline-block; margin-top: .6rem;
+    font-size: 11px; padding: 2px 8px; border-radius: 4px;
+    background: var(--blue-soft); color: var(--blue);
+    border: 1px solid var(--border); font-weight: 500;
+  }
+
+  /* ====== EARLY ACCESS ====== */
+  .early-section { background: var(--dark3); position: relative; overflow: hidden; }
+  .early-section::before {
+    content: ''; position: absolute; inset: 0; z-index: 0;
+    background:
+      radial-gradient(ellipse 50% 60% at 80% 50%, rgba(33,64,154,.5) 0%, transparent 65%),
+      radial-gradient(ellipse 28% 40% at 5% 80%, rgba(116,77,166,.15) 0%, transparent 55%);
+  }
+  .early-section .container { position: relative; z-index: 1; }
+  .early-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .early-section .sec-label { color: #33CC99; }
+  .early-section .sec-title { color: #fff; font-weight: 700; }
+  .early-section .sec-sub { color: rgba(255,255,255,.52); }
+
+  .perk-list { margin-top: 2rem; display: flex; flex-direction: column; gap: .75rem; }
+  .perk {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08);
+    border-radius: 10px; padding: .875rem 1rem;
+    transition: border-color .2s;
+  }
+  .perk:hover { border-color: rgba(255,255,255,.16); }
+  .perk-icon {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: var(--blue-soft2); flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .perk-icon svg { width: 17px; height: 17px; stroke: #7CA5F5; fill: none; stroke-width: 2; }
+  .perk-title { font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 2px; }
+  .perk-desc { font-size: 12px; color: rgba(255,255,255,.44); line-height: 1.4; }
+
+  /* CTA BOX */
+  .cta-box {
+    background: var(--white); border-radius: var(--radius-lg);
+    padding: 2rem; box-shadow: 0 24px 64px rgba(0,0,0,.38);
+    border: 1px solid var(--border);
+  }
+  .cta-box-title { font-size: 22px; font-weight: 700; color: var(--dark); margin-bottom: .4rem; line-height: 1.2; }
+  .cta-box-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5; }
+  .cta-steps { margin-bottom: 1.5rem; }
+  .cta-step {
+    display: flex; align-items: center; gap: 10px;
+    padding: .55rem 0; border-bottom: 1px solid var(--border);
+    font-size: 13px; color: var(--text-mid);
+  }
+  .cta-step:last-child { border-bottom: none; }
+  .cta-step-num {
+    width: 24px; height: 24px; border-radius: 50%;
+    background: var(--blue); color: #fff;
+    font-size: 11px; font-weight: 700; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .btn-cta-box {
+    display: block; width: 100%;
+    background: var(--blue); color: #fff;
+    font-size: 15px; font-weight: 600;
+    padding: 15px; border-radius: 8px; border: none;
+    cursor: pointer; text-decoration: none; text-align: center;
+    transition: background .15s, transform .1s;
+  }
+  .btn-cta-box:hover { background: var(--blue-dark); transform: translateY(-1px); }
+  .cta-box-note { font-size: 11px; color: var(--text-light); margin-top: .85rem; text-align: center; line-height: 1.5; }
+
+  /* ====== REGISTRADORAS ====== */
+  .reg-section { background: var(--white); }
+  .reg-body { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; margin-top: 2.5rem; }
+  .reg-logos-row { display: flex; gap: .75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .reg-logo-chip {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: .65rem 1.25rem;
+    font-size: 14px; font-weight: 600; color: var(--text-mid);
+    transition: border-color .2s, color .2s, box-shadow .2s;
+  }
+  .reg-logo-chip:hover { border-color: var(--blue); color: var(--blue); box-shadow: var(--shadow-sm); }
+  .reg-feat-list { display: flex; flex-direction: column; gap: .55rem; }
+  .reg-feat { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--text-muted); line-height: 1.4; }
+  .rf-check { color: var(--green); font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+  .reg-visual {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: var(--radius); height: 280px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: .75rem;
+    position: relative; overflow: hidden;
+  }
+  .rv-diagram { display: flex; align-items: center; gap: .5rem; }
+  .rv-node {
+    background: var(--white); border: 1px solid var(--border2);
+    border-radius: 7px; padding: .4rem .8rem;
+    font-size: 11px; font-weight: 600; color: var(--blue);
+  }
+  .rv-arrow { color: var(--text-light); font-size: 14px; }
+  .rv-center {
+    background: var(--blue); color: #fff;
+    border-radius: 7px; padding: .45rem .9rem;
+    font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .rv-center img { height: 14px; filter: brightness(0) invert(1); }
+  .rv-label { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-top: .3rem; }
+  .rv-sub { font-size: 11px; color: var(--text-light); }
+
+  /* ====== FAQ ====== */
+  .faq-section { background: var(--bg); }
+  .faq-inner { max-width: 680px; margin: 0 auto; }
+  .faq-list { margin-top: 2rem; display: flex; flex-direction: column; gap: .65rem; }
+  .faq-item {
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: var(--radius); overflow: hidden;
+    transition: box-shadow .2s;
+  }
+  .faq-item:hover { box-shadow: var(--shadow-sm); }
+  .faq-item.open { border-color: var(--border2); box-shadow: var(--shadow-sm); }
+  .faq-q {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 1.25rem; cursor: pointer;
+    font-size: 15px; font-weight: 500; color: var(--dark);
+    user-select: none; transition: color .15s;
+  }
+  .faq-q:hover { color: var(--blue); }
+  .faq-icon {
+    width: 24px; height: 24px; border-radius: 6px;
+    background: var(--blue-soft); flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--blue); font-size: 18px; line-height: 1;
+    transition: transform .25s;
+  }
+  .faq-a {
+    max-height: 0; overflow: hidden;
+    font-size: 14px; color: var(--text-muted); line-height: 1.7;
+    transition: max-height .35s ease, padding .3s ease;
+    padding: 0 1.25rem;
+  }
+  .faq-item.open .faq-a { max-height: 220px; padding: 0 1.25rem 1rem; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+  /* ====== FINAL CTA ====== */
+  .final-cta { background: var(--blue); padding: 5.5rem 2rem; text-align: center; position: relative; overflow: hidden; }
+  .final-cta::before {
+    content: ''; position: absolute; inset: 0; z-index: 0;
+    background: radial-gradient(ellipse 60% 80% at 50% 100%, rgba(23,45,114,.6) 0%, transparent 60%);
+  }
+  .final-cta .container { position: relative; z-index: 1; max-width: 580px; }
+  .final-cta h2 {
+    font-size: clamp(26px, 4vw, 44px);
+    font-weight: 700; color: #fff;
+    letter-spacing: -0.5px; margin-bottom: .9rem; line-height: 1.12;
+  }
+  .final-cta h2 span { color: #7CA5F5; }
+  .final-cta p { font-size: 16px; color: rgba(255,255,255,.62); margin: 0 auto 2rem; line-height: 1.65; }
+  .btn-final {
+    background: #fff; color: var(--blue);
+    font-size: 16px; font-weight: 700;
+    padding: 16px 36px; border-radius: 8px; border: none;
+    cursor: pointer; text-decoration: none; display: inline-block;
+    transition: transform .15s, box-shadow .2s;
+    box-shadow: 0 4px 20px rgba(0,0,0,.2);
+  }
+  .btn-final:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(0,0,0,.28); }
+  .final-note { font-size: 12px; color: rgba(255,255,255,.33); margin-top: 1.25rem; }
+
+  /* ====== FOOTER ====== */
+  footer {
+    background: var(--dark); border-top: 1px solid rgba(255,255,255,.06);
+    padding: 2rem; text-align: center;
+  }
+  .footer-logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: .5rem; }
+  .footer-logo img.logo-icon { height: 24px; width: auto; opacity: .7; filter: brightness(0) invert(1); }
+  .footer-logo img.logo-word { height: 14px; width: auto; opacity: .5; filter: brightness(0) invert(1); }
+  footer p { font-size: 12px; color: rgba(255,255,255,.3); }
+
+  /* ====== ANIMATIONS ====== */
+  .fade-up { opacity: 0; transform: translateY(22px); transition: opacity .65s ease, transform .65s ease; }
+  .fade-up.vis { opacity: 1; transform: translateY(0); }
+  .fade-up[data-d="1"] { transition-delay: .12s; }
+  .fade-up[data-d="2"] { transition-delay: .22s; }
+
+  /* ====== RESPONSIVE ====== */
+  @media(max-width:768px){
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-visual { display: none; }
+    .comparison { grid-template-columns: 1fr; }
+    .comp-mid { display: none; }
+    .steps { grid-template-columns: 1fr; }
+    .connector { display: none; }
+    .benefits-grid { grid-template-columns: 1fr 1fr; }
+    .early-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .reg-body { grid-template-columns: 1fr; }
+    nav .nav-link { display: none; }
+  }
+  @media(max-width:480px){ .benefits-grid { grid-template-columns: 1fr; } }
+  /* logo text placeholders */
+  .logo-text-mark {
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+    font-size: 18px; font-weight: 700; letter-spacing: -0.5px;
+    color: #0D1633;
+  }
+  .logo-text-mark-footer {
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+    font-size: 16px; font-weight: 700; letter-spacing: -0.5px;
+    color: rgba(255,255,255,0.5);
+  }
+  /* also clean up old img rules */
+  .nav-logo img.logo-icon, .nav-logo img.logo-word,
+  .footer-logo img.logo-icon, .footer-logo img.logo-word { display: none; }
+
+  /* SVG logo sizing */
+  .logo-svg-nav svg {
+    height: 28px;
+    width: auto;
+    display: block;
+  }
+  .logo-svg-footer svg {
+    height: 22px;
+    width: auto;
+    display: block;
+    /* invert dark paths to white for dark footer bg */
+    filter: brightness(0) invert(1);
+    opacity: 0.55;
+  }
+</style>
+</head>
+<body><div id="tr-archive-bar" role="note"><span><span class="tr-dot"></span>Arquivo de portfólio · Copy por <strong>Túlio Rodrigues</strong> para Monkey Tech</span><span class="tr-note">Versão arquivada: botões e formulários não funcionam</span><a href="../index.html#acc-lp">← Voltar ao portfólio</a></div>
+
+<!-- NAV -->
+<nav>
+      <div class="nav-logo">
+    <div class="logo-svg-nav"><svg width="266" height="56" viewBox="0 0 266 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M56.3084 26.0887C59.8781 25.4724 62.597 22.3601 62.597 18.6101C62.597 14.4193 59.2002 11.0202 55.0094 11.0202C53.3407 11.0202 51.7999 11.5582 50.546 12.4708C53.7175 16.2374 55.7987 20.9331 56.3084 26.0887Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 18.6115C0 22.1931 2.48416 25.1988 5.82402 25.9928C6.35972 20.7804 8.50018 16.042 11.7523 12.266C10.5577 11.479 9.12596 11.0215 7.58758 11.0215C3.39675 11.0215 0 14.4183 0 18.6115Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M10.8089 23.7586C10.8089 28.7269 14.035 32.9367 18.4985 34.3874C17.6167 36.0087 17.1236 37.8244 17.1236 39.7444C17.1236 46.5616 23.3506 52.087 31.0354 52.087C38.7178 52.087 44.9471 46.5616 44.9471 39.7444C44.9471 37.8505 44.4636 36.0537 43.6055 34.449C48.1709 33.0623 51.4941 28.8004 51.4941 23.7586C51.4941 17.5909 46.5211 12.5917 40.3889 12.5917C36.537 12.5917 33.145 14.5615 31.1539 17.5553C29.1604 14.5615 25.7684 12.5917 21.9189 12.5917C15.7796 12.5917 10.8089 17.5909 10.8089 23.7586ZM35.8378 22.8057C35.8378 19.8783 38.2319 17.5055 41.1806 17.5055C42.5649 17.5055 43.8236 18.027 44.7717 18.8803C43.9113 19.1435 43.2855 19.9375 43.2855 20.8762C43.2855 22.0282 44.2265 22.9621 45.3904 22.9621C45.8076 22.9621 46.194 22.8436 46.5211 22.6374L46.5258 22.8033C46.5258 25.7307 44.1317 28.1035 41.1806 28.1035C38.2295 28.1059 35.8378 25.7331 35.8378 22.8057ZM15.7749 22.8057C15.7749 19.8783 18.1666 17.5055 21.1177 17.5055C22.4997 17.5055 23.7607 18.027 24.7088 18.8803C23.8484 19.1435 23.2226 19.9375 23.2226 20.8762C23.2226 22.0282 24.1637 22.9621 25.3275 22.9621C25.7423 22.9621 26.1311 22.8436 26.4582 22.6374L26.4606 22.8033C26.4606 25.7307 24.0688 28.1035 21.1177 28.1035C18.1666 28.1059 15.7749 25.7331 15.7749 22.8057ZM32.6923 32.1521C33.4318 30.8863 34.6004 30.1112 35.3139 30.4596C36.0606 30.8247 36.0037 32.2588 35.1717 33.617C34.3587 34.9444 33.1592 35.6105 32.505 35.153C31.8792 34.7168 31.9693 33.3918 32.6923 32.1521ZM29.6084 32.1521C30.3314 33.3894 30.4191 34.7168 29.7933 35.153C29.1391 35.6105 27.942 34.942 27.1266 33.617C26.2946 32.2588 26.2377 30.8271 26.9844 30.4596C27.7003 30.1112 28.8689 30.8863 29.6084 32.1521Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M76.9306 42.724V28.459C76.9306 26.9183 77.3668 25.6454 78.2533 24.6427C79.1303 23.64 80.3369 23.1328 81.8658 23.1328C83.4895 23.1328 84.6652 23.6116 85.381 24.5669C86.0993 25.5221 86.4595 26.6884 86.4595 28.0655V42.7216H92.0299V28.459C92.0299 26.9775 92.4756 25.7212 93.3763 24.6901C94.2676 23.659 95.467 23.1328 96.9603 23.1328C98.5556 23.1328 99.7242 23.6045 100.457 24.5432C101.191 25.4842 101.559 26.6528 101.559 28.0655V42.7216H107.023V27.134C107.023 25.5553 106.786 24.19 106.309 23.0356C105.837 21.8836 105.212 20.9378 104.432 20.1959C103.654 19.4563 102.754 18.9088 101.744 18.5461C100.739 18.1929 99.6934 18.008 98.6243 18.008C97.0504 18.008 95.6092 18.3209 94.2984 18.9491C92.9757 19.5725 91.8474 20.6747 90.9016 22.2463C90.245 20.8359 89.2827 19.7787 88.0169 19.07C86.7511 18.3612 85.3289 18.008 83.7715 18.008C82.437 18.008 81.1001 18.3304 79.7656 18.9704C78.4311 19.6104 77.4237 20.5325 76.7339 21.7532V18.6954H71.3152V42.724H76.9306Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M121.797 18.9159C120.287 19.5654 118.981 20.4519 117.888 21.5849C116.796 22.7203 115.942 24.062 115.326 25.6027C114.705 27.153 114.402 28.8478 114.402 30.6824C114.402 32.5337 114.705 34.238 115.326 35.7953C115.942 37.3622 116.798 38.7109 117.888 39.8416C118.981 40.977 120.285 41.8635 121.797 42.5035C123.312 43.1435 124.95 43.4659 126.713 43.4659C128.498 43.4659 130.146 43.1435 131.644 42.5035C133.142 41.8635 134.436 40.977 135.552 39.8416C136.657 38.7109 137.522 37.3622 138.139 35.7953C138.76 34.238 139.072 32.5337 139.072 30.6824C139.072 28.8478 138.76 27.153 138.139 25.6027C137.522 24.062 136.657 22.7203 135.552 21.5849C134.438 20.4543 133.142 19.5677 131.644 18.9159C130.146 18.2759 128.498 17.9535 126.713 17.9535C124.95 17.9535 123.309 18.2759 121.797 18.9159ZM124.194 37.8362C123.392 37.5139 122.691 37.0256 122.086 36.3856C121.482 35.7456 120.994 34.9515 120.621 33.9986C120.249 33.0433 120.064 31.9364 120.064 30.6801C120.064 29.4333 120.249 28.3453 120.621 27.4042C120.994 26.4632 121.482 25.6762 122.086 25.0362C122.691 24.3962 123.392 23.9174 124.194 23.6045C124.988 23.294 125.827 23.1328 126.713 23.1328C127.583 23.1328 128.422 23.294 129.224 23.6045C130.018 23.9174 130.726 24.3962 131.347 25.0362C131.964 25.6762 132.452 26.4632 132.812 27.4042C133.173 28.3453 133.353 29.4333 133.353 30.6801C133.353 31.9364 133.17 33.041 132.812 33.9986C132.452 34.9515 131.964 35.7456 131.347 36.3856C130.726 37.0256 130.018 37.5139 129.224 37.8362C128.422 38.1657 127.586 38.3269 126.713 38.3269C125.827 38.3269 124.99 38.1657 124.194 37.8362Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M152.695 28.862C152.695 27.2833 153.107 25.9393 153.939 24.8395C154.774 23.7444 156.002 23.1873 157.633 23.1873C159.42 23.1873 160.686 23.7112 161.418 24.747C162.153 25.7782 162.52 27.0368 162.52 28.5159V42.724H168.183V27.5275C168.183 26.219 167.998 24.9841 167.643 23.8273C167.282 22.6801 166.756 21.6703 166.052 20.8004C165.35 19.9304 164.466 19.243 163.397 18.75C162.319 18.2546 161.053 18.0104 159.588 18.0104C158.246 18.0104 156.931 18.3162 155.651 18.9183C154.369 19.5275 153.33 20.5254 152.55 21.9026V18.6955H147.032V42.724H152.695V28.862Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M199.593 18.6954H192.074L182.939 28.414V7H177.318V42.724H182.939V36.0158L185.866 32.9035L192.852 42.724H199.792L189.822 28.862L199.593 18.6954Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M222.405 34.3328C222.01 35.5204 221.353 36.5159 220.431 37.3171C219.497 38.1278 218.172 38.5284 216.446 38.5284C215.569 38.5284 214.744 38.3743 213.979 38.0567C213.218 37.7509 212.538 37.3124 211.95 36.753C211.359 36.1983 210.888 35.537 210.535 34.7808C210.179 34.0247 209.978 33.1856 209.947 32.2611H227.343C227.374 32.1995 227.402 31.9909 227.433 31.6448C227.466 31.3059 227.49 30.8958 227.49 30.4336C227.49 28.5278 227.222 26.8092 226.701 25.2827C226.184 23.7562 225.428 22.4454 224.434 21.3574C223.441 20.2789 222.221 19.4374 220.77 18.8448C219.319 18.2522 217.679 17.9511 215.863 17.9511C214.36 17.9511 212.907 18.2617 211.514 18.8685C210.108 19.4777 208.873 20.3357 207.797 21.438C206.718 22.5402 205.865 23.8652 205.232 25.4084C204.599 26.9491 204.286 28.6771 204.286 30.5853C204.286 32.6238 204.613 34.4395 205.287 36.0371C205.95 37.6324 206.837 38.9811 207.944 40.0834C209.048 41.1856 210.338 42.0271 211.805 42.596C213.27 43.1672 214.811 43.4611 216.446 43.4611C217.88 43.4611 219.177 43.2597 220.355 42.8686C221.528 42.4751 222.569 41.9346 223.484 41.2425C224.392 40.5574 225.153 39.7562 225.774 38.8294C226.39 37.905 226.867 36.9165 227.191 35.8617L222.405 34.3328ZM210.094 28.0679C210.125 27.4516 210.29 26.8187 210.582 26.1716C210.871 25.5316 211.272 24.9556 211.76 24.4436C212.248 23.9363 212.836 23.5263 213.538 23.211C214.239 22.9052 215.024 22.7417 215.913 22.7417C216.89 22.7417 217.736 22.8957 218.452 23.1873C219.17 23.4812 219.774 23.8723 220.263 24.3678C220.751 24.8632 221.116 25.4321 221.36 26.0721C221.604 26.7192 221.742 27.3805 221.773 28.0679H210.094Z" fill="#0273E8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M242.677 52.4425L257.821 18.6954H251.817L245.419 33.8896L238.579 18.6954H232.176L242.336 39.8606L236.625 52.4425H242.677Z" fill="#0273E8"/>
+</svg></div>
+  </div>
+  <div class="nav-right">
+    <a href="#como-funciona" class="nav-link">Como funciona</a>
+    <a href="#beneficios" class="nav-link">Benefícios</a>
+    <a href="#faq" class="nav-link">Dúvidas</a>
+    <a href="#acesso" class="btn-nav">Quero testar gratuitamente</a>
+  </div>
+</nav>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  <span class="ub-text"><strong>Lançamento oficial em semanas.</strong> Cadastre-se agora e garanta teste grátis + desconto exclusivo.</span>
+  <span class="ub-sep">·</span>
+  <a href="#acesso" class="ub-cta">Quero testar a plataforma →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-inner container">
+    <div class="fade-up">
+      <div class="eyebrow">
+        <div class="eyebrow-dot"></div>
+        Acesso antecipado aberto para fornecedores Monkey
+      </div>
+      <h1>Seja um dos primeiros<br>a gerir suas<br><span class="accent">duplicatas escriturais</span></h1>
+      <p class="hero-sub">
+        O Banco Central está transformando o mercado de recebíveis.
+        Quem se organiza agora <strong>chega pronto no dia do lançamento</strong> — com teste grátis, desconto no plano e vantagem real sobre quem esperou.
+      </p>
+      <div class="hero-actions">
+        <a href="#acesso" class="btn-primary">Quero testar antes do lançamento →</a>
+        <a href="#como-funciona" class="btn-ghost">Entender como funciona</a>
+      </div>
+      <div class="hero-guarantee">
+        <div class="hg-item">Sem novo cadastro</div>
+        <div class="hg-item">Período de teste gratuito</div>
+        <div class="hg-item">Migração automática</div>
+      </div>
+    </div>
+    <div class="hero-visual fade-up" data-d="2">
+      <div class="float-badge fb1">
+        <div class="fb-dot"></div>
+        Plataforma pronta para produção
+      </div>
+      <div class="hero-card">
+        <div class="hc-header">
+          <div class="hc-dots"><div class="hc-dot"></div><div class="hc-dot"></div><div class="hc-dot"></div></div>
+          <div class="hc-label">Gestão de duplicatas · visão geral</div>
+        </div>
+        <div class="hc-body">
+          <div class="hc-section">Resumo do período</div>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-label">Títulos registrados</div>
+              <div class="stat-val">148</div>
+              <div class="stat-sub">↑ 12% vs mês anterior</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Disponível para antecipar</div>
+              <div class="stat-val gr">R$&nbsp;84k</div>
+              <div class="stat-sub">3 registradoras ativas</div>
+            </div>
+          </div>
+          <div class="hc-section">Status dos títulos</div>
+          <div class="bar-item">
+            <div class="bar-label-row"><span>Registradas</span><span style="color:#fff">87%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:87%;background:#21409A"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label-row"><span>Aguardando aceite</span><span>9%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:9%;background:#744DA6"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label-row"><span>Pendentes</span><span>4%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:4%;background:#CE596D"></div></div>
+          </div>
+          <div class="hc-badge">✓ Integrado — B3 · CERC · Núclea</div>
+        </div>
+      </div>
+      <div class="float-badge fb2">
+        <div class="fb-dot-blue"></div>
+        Migração automática de dados
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE MUDA -->
+<section class="what-section fade-up">
+  <div class="container">
+    <div class="sec-label">O novo cenário</div>
+    <h2 class="sec-title">O mercado de recebíveis está<br>mudando de forma definitiva</h2>
+    <p class="sec-sub">A duplicata escritural não é tendência — é uma regulamentação do Banco Central que vai se tornar obrigatoriedade. Quem se prepara agora não enfrenta pressão depois.</p>
+    <div class="comparison">
+      <div class="comp-col comp-before">
+        <div class="comp-head before">Hoje — modelo atual</div>
+        <div class="comp-item before"><div class="ci-icon ci-x">✕</div>Controle manual e descentralizado por empresa</div>
+        <div class="comp-item before"><div class="ci-icon ci-x">✕</div>Duplicatas sem rastreabilidade padronizada</div>
+        <div class="comp-item before"><div class="ci-icon ci-x">✕</div>Antecipação burocrática, com menos opções</div>
+        <div class="comp-item before"><div class="ci-icon ci-x">✕</div>Risco de duplicidade e divergências</div>
+        <div class="comp-item before"><div class="ci-icon ci-x">✕</div>Cada banco com suas próprias regras</div>
+      </div>
+      <div class="comp-mid">
+        <div class="comp-arrow-circle">→</div>
+      </div>
+      <div class="comp-col comp-after">
+        <div class="comp-head after">Com a duplicata escritural</div>
+        <div class="comp-item after"><div class="ci-icon ci-ok">✓</div>Registro digital único, auditável e rastreável</div>
+        <div class="comp-item after"><div class="ci-icon ci-ok">✓</div>Título padronizado reconhecido por todo o mercado</div>
+        <div class="comp-item after"><div class="ci-icon ci-ok">✓</div>Mais instituições dispostas a financiar, com taxas menores</div>
+        <div class="comp-item after"><div class="ci-icon ci-ok">✓</div>Segurança jurídica total para todas as partes</div>
+        <div class="comp-item after"><div class="ci-icon ci-ok">✓</div>Visibilidade real do seu caixa em tempo real</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona" class="steps-section fade-up">
+  <div class="container">
+    <div class="sec-label">Simples assim</div>
+    <h2 class="sec-title">Três passos para estar<br>pronto no dia do lançamento</h2>
+    <p class="sec-sub">Como você já é fornecedor Monkey, o processo foi desenhado para ser o mais simples possível. Sem formulários, sem aprovação manual.</p>
+    <div class="steps">
+      <div class="step-card">
+        <div class="step-num-badge">1</div>
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        </div>
+        <div class="step-title">Faça login na plataforma</div>
+        <div class="step-desc">Acesse com suas credenciais Monkey já existentes. Nada de formulários ou aprovação — você já está cadastrado.</div>
+        <div class="connector">→</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num-badge">2</div>
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+        </div>
+        <div class="step-title">Seus dados migram automaticamente</div>
+        <div class="step-desc">Todas as suas informações já cadastradas são transferidas na hora. Zero retrabalho, zero perda de histórico.</div>
+        <div class="connector">→</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num-badge">3</div>
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3a9 9 0 100 18A9 9 0 0012 3z"/></svg>
+        </div>
+        <div class="step-title">Assine o termo e está feito</div>
+        <div class="step-desc">O termo de adesão aparece automaticamente após o login. Assine e você já está elegível para o teste gratuito.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section id="beneficios" class="benefits-section fade-up">
+  <div class="container">
+    <div class="sec-label">O que você terá</div>
+    <h2 class="sec-title">Tudo que a plataforma<br>coloca na sua mão</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon bi-blue">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <div class="benefit-title">Visão consolidada dos seus títulos</div>
+        <div class="benefit-desc">Todas as duplicatas em um só lugar, com status em tempo real: emitida, registrada, aceita ou liquidada.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon bi-green">
+          <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <div class="benefit-title">Mais liquidez para antecipar</div>
+        <div class="benefit-desc">Título padronizado significa mais financiadores interessados. Acesso a condições mais competitivas quando o BC liberar as operações.</div>
+        <div class="benefit-tag">Em breve</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon bi-blue">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="benefit-title">Integração com as 3 registradoras</div>
+        <div class="benefit-desc">B3, CERC e Núclea já integradas e testadas. Uma conexão, cobertura completa do mercado.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon bi-purple">
+          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <div class="benefit-title">Processo 100% automatizado</div>
+        <div class="benefit-desc">Emissão, aceites, negociações e liquidação sem ação manual. Menos erro humano, mais previsibilidade.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon bi-blue">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="benefit-title">Conformidade automática com o BC</div>
+        <div class="benefit-desc">Adequação à Resolução 339 e normas em vigor, sem precisar acompanhar cada atualização regulatória.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon bi-pink">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <div class="benefit-title">Custo previsível, sem surpresas</div>
+        <div class="benefit-desc">Registro e escrituração gratuitos. Saiba exatamente o que paga antes de assinar qualquer coisa.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACESSO ANTECIPADO -->
+<section id="acesso" class="early-section fade-up">
+  <div class="container">
+    <div class="early-grid">
+      <div>
+        <div class="sec-label">Por que entrar agora</div>
+        <h2 class="sec-title">Quem chega primeiro<br>larga na frente</h2>
+        <p class="sec-sub">Não é urgência artificial. É a diferença real entre quem se adapta com calma e quem vai correr quando a obrigatoriedade chegar.</p>
+        <div class="perk-list">
+          <div class="perk">
+            <div class="perk-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div>
+              <div class="perk-title">Teste grátis antes do lançamento oficial</div>
+              <div class="perk-desc">Explore a plataforma sem custo e chegue pronto no dia em que o BC liberar as operações.</div>
+            </div>
+          </div>
+          <div class="perk">
+            <div class="perk-icon">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <div>
+              <div class="perk-title">Desconto exclusivo no plano</div>
+              <div class="perk-desc">Condição especial para cadastros antecipados. Não estará disponível após o lançamento oficial.</div>
+            </div>
+          </div>
+          <div class="perk">
+            <div class="perk-icon">
+              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <div class="perk-title">Se adapte antes de ser obrigatório</div>
+              <div class="perk-desc">Quem aprende a usar com calma evita erros e retrabalho quando o mercado exigir conformidade total.</div>
+            </div>
+          </div>
+          <div class="perk">
+            <div class="perk-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <div>
+              <div class="perk-title">Pronto para antecipar no dia 1</div>
+              <div class="perk-desc">Com tudo configurado, você acessa liquidez imediatamente assim que o BC abrir as operações.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="cta-box">
+          <div class="cta-box-title">Garanta seu acesso agora</div>
+          <div class="cta-box-sub">Como fornecedor Monkey, o processo é automático. Três passos e você já está dentro.</div>
+          <div class="cta-steps">
+            <div class="cta-step"><div class="cta-step-num">1</div>Faça login com suas credenciais Monkey</div>
+            <div class="cta-step"><div class="cta-step-num">2</div>Seus dados migram automaticamente</div>
+            <div class="cta-step"><div class="cta-step-num">3</div>Assine o termo de adesão que aparece na tela</div>
+          </div>
+          <a href="#" class="btn-cta-box">Acessar e iniciar meu teste →</a>
+          <div class="cta-box-note">Teste gratuito · Migração automática · Sem novo cadastro</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRADORAS -->
+<section class="reg-section fade-up">
+  <div class="container">
+    <div class="sec-label">Infraestrutura</div>
+    <h2 class="sec-title">Uma conexão.<br>Três registradoras cobertas.</h2>
+    <p class="sec-sub">A Monkey funciona como HUB central — você não precisa gerenciar integrações diferentes com cada registradora.</p>
+    <div class="reg-body">
+      <div>
+        <div class="reg-logos-row">
+          <div class="reg-logo-chip">[B]³</div>
+          <div class="reg-logo-chip">CERC</div>
+          <div class="reg-logo-chip">Núclea</div>
+        </div>
+        <div class="reg-feat-list">
+          <div class="reg-feat"><span class="rf-check">✓</span>Integrações testadas de ponta a ponta</div>
+          <div class="reg-feat"><span class="rf-check">✓</span>Jornadas do sacador, sacado e financiador cobertas</div>
+          <div class="reg-feat"><span class="rf-check">✓</span>Testes em ambiente de homologação concluídos</div>
+          <div class="reg-feat"><span class="rf-check">✓</span>Plataforma pronta para entrada em produção</div>
+          <div class="reg-feat"><span class="rf-check">✓</span>Conformidade plena com Resolução 339 do Banco Central</div>
+        </div>
+      </div>
+      <div class="reg-visual">
+        <div class="rv-diagram">
+          <div class="rv-node">B3</div>
+          <div class="rv-arrow">→</div>
+          <div class="rv-center">
+            <img src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAYACQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAEI/8QAIhAAAgIBAwQDAAAAAAAAAAAAAQIAEQMEEhMhMUFRIjOR/8QAGAEAAwEBAAAAAAAAAAAAAAAAAQIDAAT/xAAcEQADAQADAQEAAAAAAAAAAAAAAQIRAxIhIjH/2gAMAwEAAhEDEQA/APH2TaVTElAN5HqRU4eQ4uNaHSz3mdGKsGHibUCOOVUAY9rnRL7shS6oryLjwLezcSelzh2JszIAATTAS7aXFZFFUP2ZtU4+pVoKYayVoJ+nhPULi5Pl0NeImWJJ3r3CqjF+ia9LmUIEY0R2uIginL8Ncpr0ufKiiywmDI29y3sxEflpt4LxSktIxESJU//Z" alt="monkey">
+          </div>
+          <div class="rv-arrow">←</div>
+          <div class="rv-node">CERC</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;margin-top:.3rem">
+          <div class="rv-arrow" style="transform:rotate(90deg);opacity:.4">→</div>
+          <div class="rv-node" style="opacity:.55;font-size:10px">Núclea</div>
+        </div>
+        <div class="rv-label">HUB multi-registradora</div>
+        <div class="rv-sub">Substituir por imagem da plataforma</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-section fade-up">
+  <div class="faq-inner container">
+    <div class="sec-label" style="text-align:center">Perguntas frequentes</div>
+    <h2 class="sec-title" style="text-align:center">Respostas diretas para<br>quem ainda tem dúvidas</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Preciso fazer um novo cadastro do zero?<div class="faq-icon">+</div></div>
+        <div class="faq-a">Não. Como você já é fornecedor Monkey, seus dados são migrados automaticamente no momento em que você faz login na nova plataforma. O único passo necessário é assinar o termo de adesão que aparece na tela logo após entrar.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Meu processo de emissão de nota fiscal muda?<div class="faq-icon">+</div></div>
+        <div class="faq-a">Não muda nada no seu processo atual. A duplicata escritural nasce a partir da nota fiscal já emitida, e o registro acontece automaticamente pela plataforma, sem nenhuma intervenção manual da sua parte.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Posso usar agora ou preciso esperar o lançamento oficial?<div class="faq-icon">+</div></div>
+        <div class="faq-a">Ao se cadastrar agora, você garante acesso antecipado e entra na lista do teste grátis. Assim que o lançamento oficial acontecer — previsto para as próximas semanas — você já estará pronto e com desconto no plano garantido. Quem espera o lançamento não terá essas condições.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Quanto custa depois do período de teste?<div class="faq-icon">+</div></div>
+        <div class="faq-a">Registro e escrituração são gratuitos. Quem se cadastrar antecipadamente garante desconto exclusivo no plano pago. Os valores serão apresentados com transparência antes de qualquer cobrança.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Preciso me preocupar com as regras do Banco Central?<div class="faq-icon">+</div></div>
+        <div class="faq-a">Não. A plataforma garante conformidade automática com a Resolução 339 e as normas em vigor. Você opera dentro das regras sem precisar acompanhar cada atualização regulatória — isso é responsabilidade da Monkey.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <h2>O mercado está mudando.<br><span>Você chega na frente.</span></h2>
+    <p>Como fornecedor Monkey, o cadastro é automático. Teste grátis garantido. Desconto exclusivo para quem entra antes do lançamento.</p>
+    <a href="#acesso" class="btn-final">Quero testar antes do lançamento →</a>
+    <div class="final-note">Login com credenciais Monkey · Migração automática · Período de teste gratuito</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+      <div class="footer-logo">
+    <div class="logo-svg-footer"><svg width="152" height="32" viewBox="0 0 152 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M32.1762 12.6106C34.2161 12.2584 35.7697 10.4799 35.7697 8.33711C35.7697 5.94236 33.8287 4 31.4339 4C30.4804 4 29.6 4.30747 28.8834 4.82895C30.6957 6.98126 31.885 9.66453 32.1762 12.6106Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 8.33849C0 10.3851 1.41952 12.1026 3.32801 12.5564C3.63413 9.57786 4.85724 6.87021 6.71562 4.71249C6.03295 4.26279 5.21483 4.00137 4.33576 4.00137C1.941 4.00137 0 5.94237 0 8.33849Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M6.17654 11.2791C6.17654 14.1181 8.02002 16.5237 10.5705 17.3527C10.0667 18.2792 9.78494 19.3167 9.78494 20.4139C9.78494 24.3094 13.3432 27.4667 17.7345 27.4667C22.1245 27.4667 25.6841 24.3094 25.6841 20.4139C25.6841 19.3316 25.4078 18.3049 24.9174 17.3879C27.5262 16.5955 29.4252 14.1601 29.4252 11.2791C29.4252 7.75468 26.5835 4.89804 23.0794 4.89804C20.8783 4.89804 18.94 6.02363 17.8022 7.73437C16.6631 6.02363 14.7248 4.89804 12.5251 4.89804C9.01694 4.89804 6.17654 7.75468 6.17654 11.2791ZM20.4787 10.7346C20.4787 9.06178 21.8468 7.70592 23.5318 7.70592C24.3228 7.70592 25.0421 8.00391 25.5839 8.49153C25.0922 8.64188 24.7346 9.09564 24.7346 9.63202C24.7346 10.2903 25.2723 10.824 25.9374 10.824C26.1758 10.824 26.3966 10.7563 26.5835 10.6384L26.5862 10.7332C26.5862 12.406 25.2181 13.7619 23.5318 13.7619C21.8454 13.7633 20.4787 12.4074 20.4787 10.7346ZM9.01423 10.7346C9.01423 9.06178 10.3809 7.70592 12.0673 7.70592C12.8569 7.70592 13.5775 8.00391 14.1193 8.49153C13.6277 8.64188 13.2701 9.09564 13.2701 9.63202C13.2701 10.2903 13.8078 10.824 14.4729 10.824C14.7099 10.824 14.932 10.7563 15.119 10.6384L15.1203 10.7332C15.1203 12.406 13.7536 13.7619 12.0673 13.7619C10.3809 13.7633 9.01423 12.4074 9.01423 10.7346ZM18.6813 16.0754C19.1039 15.3521 19.7717 14.9092 20.1794 15.1083C20.6061 15.3169 20.5736 16.1363 20.0981 16.9125C19.6335 17.671 18.9481 18.0516 18.5743 17.7902C18.2167 17.541 18.2682 16.7838 18.6813 16.0754ZM16.9191 16.0754C17.3322 16.7824 17.3823 17.541 17.0248 17.7902C16.6509 18.0516 15.9669 17.6696 15.5009 16.9125C15.0255 16.1363 14.993 15.3182 15.4197 15.1083C15.8287 14.9092 16.4965 15.3521 16.9191 16.0754Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M43.9604 23.4137V15.2623C43.9604 14.3819 44.2096 13.6545 44.7162 13.0816C45.2173 12.5086 45.9068 12.2187 46.7804 12.2187C47.7083 12.2187 48.3801 12.4924 48.7892 13.0382C49.1996 13.5841 49.4055 14.2505 49.4055 15.0375V23.4123H52.5885V15.2623C52.5885 14.4157 52.8432 13.6979 53.3579 13.1087C53.8672 12.5194 54.5526 12.2187 55.4059 12.2187C56.3175 12.2187 56.9852 12.4883 57.4038 13.0247C57.8237 13.5624 58.0336 14.2302 58.0336 15.0375V23.4123H61.1558V14.5051C61.1558 13.603 61.0203 12.8229 60.748 12.1632C60.4785 11.5049 60.1209 10.9645 59.6753 10.5405C59.231 10.1179 58.7163 9.80502 58.1393 9.59779C57.565 9.39596 56.9676 9.29031 56.3568 9.29031C55.4574 9.29031 54.6338 9.46911 53.8848 9.82805C53.129 10.1843 52.4842 10.8141 51.9438 11.7122C51.5686 10.9062 51.0187 10.3021 50.2954 9.89713C49.5721 9.49213 48.7594 9.29031 47.8694 9.29031C47.1069 9.29031 46.3429 9.47453 45.5803 9.84024C44.8178 10.206 44.2421 10.7329 43.8479 11.4304V9.68312H40.7515V23.4137H43.9604Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M69.5984 9.80908C68.7356 10.1802 67.9892 10.6868 67.3648 11.3343C66.7404 11.9831 66.2528 12.7497 65.9006 13.6301C65.5457 14.516 65.3723 15.4844 65.3723 16.5328C65.3723 17.5907 65.5457 18.5646 65.9006 19.4545C66.2528 20.3498 66.7417 21.1205 67.3648 21.7666C67.9892 22.4154 68.7342 22.922 69.5984 23.2877C70.4639 23.6534 71.3999 23.8376 72.4076 23.8376C73.4275 23.8376 74.3689 23.6534 75.225 23.2877C76.081 22.922 76.8206 22.4154 77.4585 21.7666C78.0897 21.1205 78.5841 20.3498 78.9363 19.4545C79.2912 18.5646 79.47 17.5907 79.47 16.5328C79.47 15.4844 79.2912 14.516 78.9363 13.6301C78.5841 12.7497 78.0897 11.9831 77.4585 11.3343C76.8219 10.6882 76.081 10.1816 75.225 9.80908C74.3689 9.44337 73.4275 9.25916 72.4076 9.25916C71.3999 9.25916 70.4625 9.44337 69.5984 9.80908ZM70.9678 20.6207C70.5099 20.4365 70.109 20.1575 69.7636 19.7918C69.4182 19.426 69.1392 18.9723 68.9265 18.4278C68.7139 17.8819 68.6082 17.2494 68.6082 16.5315C68.6082 15.819 68.7139 15.1973 68.9265 14.6596C69.1392 14.1218 69.4182 13.6721 69.7636 13.3064C70.109 12.9407 70.5099 12.6671 70.9678 12.4883C71.4215 12.3108 71.901 12.2187 72.4076 12.2187C72.9047 12.2187 73.3842 12.3108 73.842 12.4883C74.2958 12.6671 74.7008 12.9407 75.0557 13.3064C75.4078 13.6721 75.6868 14.1218 75.8927 14.6596C76.0986 15.1973 76.2016 15.819 76.2016 16.5315C76.2016 17.2494 76.0973 17.8806 75.8927 18.4278C75.6868 18.9723 75.4078 19.426 75.0557 19.7918C74.7008 20.1575 74.2958 20.4365 73.842 20.6207C73.3842 20.809 72.9061 20.9011 72.4076 20.9011C71.901 20.9011 71.4229 20.809 70.9678 20.6207Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M87.2543 15.4926C87.2543 14.5905 87.49 13.8225 87.9654 13.194C88.4422 12.5682 89.1438 12.2499 90.0757 12.2499C91.097 12.2499 91.8203 12.5492 92.2389 13.1412C92.6588 13.7304 92.8687 14.4496 92.8687 15.2948V23.4137H96.1046V14.73C96.1046 13.9823 95.999 13.2766 95.7958 12.6156C95.5899 11.96 95.2892 11.383 94.8869 10.8859C94.486 10.3888 93.9808 9.996 93.3699 9.71426C92.7536 9.43117 92.0303 9.29166 91.1932 9.29166C90.4266 9.29166 89.6748 9.46639 88.9434 9.81043C88.2106 10.1585 87.6173 10.7288 87.1717 11.5157V9.68311H84.0184V23.4137H87.2543V15.4926Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M114.053 9.68311H109.757L104.536 15.2366V3H101.325V23.4137H104.536V19.5805L106.209 17.802L110.201 23.4137H114.167L108.47 15.4926L114.053 9.68311Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M127.089 18.6188C126.863 19.2974 126.487 19.8663 125.961 20.3241C125.427 20.7873 124.67 21.0162 123.684 21.0162C123.182 21.0162 122.711 20.9282 122.274 20.7467C121.839 20.572 121.45 20.3214 121.114 20.0017C120.777 19.6848 120.507 19.3069 120.305 18.8748C120.102 18.4427 119.987 17.9632 119.97 17.4349H129.91C129.928 17.3997 129.944 17.2805 129.962 17.0828C129.981 16.8891 129.994 16.6547 129.994 16.3906C129.994 15.3016 129.841 14.3196 129.543 13.4473C129.248 12.575 128.816 11.8259 128.248 11.2042C127.681 10.5879 126.983 10.1071 126.154 9.76846C125.325 9.42983 124.388 9.25781 123.35 9.25781C122.492 9.25781 121.661 9.43525 120.865 9.782C120.062 10.1301 119.356 10.6204 118.741 11.2503C118.125 11.8801 117.637 12.6373 117.275 13.5191C116.914 14.3995 116.735 15.3869 116.735 16.4773C116.735 17.6422 116.922 18.6797 117.307 19.5927C117.686 20.5042 118.192 21.275 118.825 21.9048C119.456 22.5346 120.193 23.0155 121.031 23.3406C121.869 23.667 122.749 23.835 123.684 23.835C124.503 23.835 125.244 23.7198 125.917 23.4963C126.588 23.2715 127.182 22.9627 127.705 22.5671C128.224 22.1757 128.659 21.7179 129.014 21.1883C129.366 20.66 129.638 20.0952 129.824 19.4924L127.089 18.6188ZM120.054 15.0388C120.071 14.6867 120.166 14.325 120.333 13.9552C120.498 13.5895 120.727 13.2604 121.006 12.9678C121.285 12.6779 121.621 12.4436 122.022 12.2635C122.423 12.0887 122.871 11.9953 123.379 11.9953C123.937 11.9953 124.42 12.0833 124.83 12.2499C125.24 12.4179 125.585 12.6414 125.864 12.9244C126.143 13.2075 126.352 13.5326 126.491 13.8983C126.631 14.2681 126.71 14.646 126.727 15.0388H120.054Z" fill="#000F1E"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M138.673 28.9671L147.326 9.68311H143.895L140.24 18.3655L136.331 9.68311H132.672L138.477 21.7775L135.214 28.9671H138.673Z" fill="#000F1E"/>
+</svg></div>
+  </div>
+  <p>Plataforma de Gestão de Duplicatas Escriturais</p>
+  <p style="margin-top:.35rem">© 2025 Monkey · Todos os direitos reservados</p>
+</footer>
+
+<script>
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+<script>(function(){var b=document.getElementById('tr-archive-bar');if(!b)return;var moved=[];
+function f(){var h=b.offsetHeight;document.documentElement.style.setProperty('--tr-bar-h',h+'px');
+moved.forEach(function(e){e.style.removeProperty('top')});moved=[];
+var all=document.body.querySelectorAll('*');for(var i=0;i<all.length;i++){var e=all[i];if(e===b||b.contains(e))continue;
+var cs=getComputedStyle(e);if((cs.position==='fixed'||cs.position==='sticky')&&parseFloat(cs.top)===0&&e.offsetHeight<300){e.style.setProperty('top',h+'px','important');moved.push(e)}}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();addEventListener('load',f);addEventListener('resize',f)})();</script></body>
+</html>
